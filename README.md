@@ -35,9 +35,10 @@ Windows (PowerShell):
 irm https://mozg.world/code/install.ps1 | iex
 ```
 
-Если `mozg.world` у вас ещё не открывается — те же установщики из этого репозитория:
-`curl -fsSL https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/latest/download/install.sh | bash`,
-`irm https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/latest/download/install.ps1 | iex`.
+Если `mozg.world` у вас не открывается — те же установщики из этого репозитория (любой релиз
+`vX.Y.Z` с 0.2.22 сам находит и ставит последнюю версию):
+`curl -fsSL https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/download/v0.2.22/install.sh | bash`,
+`irm https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/download/v0.2.22/install.ps1 | iex`.
 
 Установщик сам выбирает сборку под систему, сверяет контрольную сумму (SHA-256) и кладёт `mozg`
 (и синоним `mori`) в `~/.local/bin` (Windows — `%LOCALAPPDATA%\mozg\bin`, папка добавляется в PATH;
@@ -59,7 +60,8 @@ mozg                  # запустить агента в папке проек
 ## Ручная установка
 
 Скачайте архив под свою систему со страницы
-[последнего релиза](https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/latest) и
+[последнего релиза Mozg](https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases) — тег `vX.Y.Z`, заголовок «Mozg 0.2.…»; релизы
+`mozg-desktop-v…` в том же списке — это приложение Mozg Desktop, архивов агента в них нет — и
 проверьте сумму по `SHA256SUMS.txt`:
 
 | Система | Файл |
@@ -134,9 +136,10 @@ Windows (PowerShell):
 irm https://mozg.world/code/install.ps1 | iex
 ```
 
-If `mozg.world` does not open for you yet, use the same installers from this repository:
-`curl -fsSL https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/latest/download/install.sh | bash`,
-`irm https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/latest/download/install.ps1 | iex`.
+If `mozg.world` does not open for you, use the same installers from this repository (any `vX.Y.Z`
+release since 0.2.22 finds and installs the latest version by itself):
+`curl -fsSL https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/download/v0.2.22/install.sh | bash`,
+`irm https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/download/v0.2.22/install.ps1 | iex`.
 
 The installer picks the build for your system, verifies its SHA-256 checksum and puts `mozg` (plus
 the `mori` alias) into `~/.local/bin` (Windows: `%LOCALAPPDATA%\mozg\bin`, added to your user PATH;
@@ -158,7 +161,8 @@ In VS Code, Cursor and other editors, run `mozg` in the integrated terminal.
 ## Manual install
 
 Download the archive for your system from the
-[latest release](https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases/latest) (see the
+[latest Mozg release](https://github.com/MORI-AI-PLATFORM/mori-code-releases/releases) — tag `vX.Y.Z`, titled "Mozg 0.2.…"; the `mozg-desktop-v…`
+releases in the same list are the Mozg Desktop app and carry no agent archives (see the
 table above; before 0.2.0 the archives were named `mori-code-<version>-…` with a `mori` binary) and
 verify it against `SHA256SUMS.txt`.
 
